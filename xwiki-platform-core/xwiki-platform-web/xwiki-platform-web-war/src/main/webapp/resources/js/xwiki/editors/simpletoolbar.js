@@ -42,7 +42,7 @@ require(['jquery'], function ($) {
       let endPos = textarea.selectionEnd;
       let scrollTop = textarea.scrollTop;
       let textareaVal = $(textarea).val();
-      let subst, myText = (textareaVal).substring(startPos, endPos);
+      let subst, myText = textareaVal.substring(startPos, endPos);
       if (!myText) {
         myText = sampleText;
       }
